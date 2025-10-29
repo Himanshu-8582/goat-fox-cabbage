@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolf, Goat, Cabbage Problem</title>
+
+    <link rel='stylesheet' type='text/css' media='screen' href='css/style.css'>
+    <script src='js/game.js'></script>
+</head>
+
+<body>
+    <div id="game">
+        <img id="land" src=img/land.png>
+        <img id="boatman" src=img/boatman.png onClick="clickedBoatMan()">
+        <img id="boat-cargo" onClick="clickedBoatCargo()">
+
+        <img id="left-wolf" class="thing thing-left" src=img/wolf.png onClick="clickedLeftWolf()">
+        <img id="left-goat" class="thing thing-left" src=img/goat.png onClick="clickedLeftGoat()">
+        <img id="left-cabbage" class="thing thing-left" src=img/cabbage.png onClick="clickedLeftCabbage()">
+
+        <img id="right-wolf" class="thing thing-right" onClick="clickedRightWolf()">
+        <img id="right-goat" class="thing thing-right" onClick="clickedRightGoat()">
+        <img id="right-cabbage" class="thing thing-right" onClick="clickedRightCabbage()">
+    </div>
+
+    <button id="btn-reset" type="button">Reset Game</button>
+
+    <h1>Wolf, Goat, Cabbage Problem</h1>
+    <p>
+        A classic conundrum.<br>
+        You have a wolf, a goat, one big cabbage, and a boat.
+        You are trying to get to the other side of the river with everything.
+        However, there is a problem. You cannot leave certain elements alone unless the man is there.
+        If you leave things alone without the man, they will eat each other.
+    </p>
+    <ul>
+        <li>The wolf will eat the goat.</li>
+        <li>The goat will eat the cabbage.</li>
+    </ul>
+    <p>
+        Click an item to take it on and off the boat.
+        Click the boatman to move the boat.
+        Along with yourself, you can cross the river with the boat and one other thing.
+        Once the boat moves away, something may eat something.
+    </p>
+
+    <script>
+        initGame();
+    </script>
+</body>
+
+</html>
